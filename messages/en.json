@@ -1,0 +1,540 @@
+{
+  "common": {
+    "brandName": "SakhTravel",
+    "bookTour": "Book a Tour",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "viewProgram": "View Program",
+    "viewTours": "View Tours",
+    "days": "days",
+    "from": "from",
+    "rubles": "₽",
+    "perPerson": "/person",
+    "search": "Search",
+    "searchPlaceholder": "Search tours or locations...",
+    "close": "Close",
+    "swipeHint": "← Swipe →",
+    "popular": "Popular",
+    "new": "New",
+    "seasonal": "Seasonal",
+    "forBusiness": "For Business",
+    "askQuestion": "Ask a Question",
+    "noSpam": "No spam",
+    "responseIn30min": "Response within 30 min"
+  },
+  "nav": {
+    "destinations": "Destinations",
+    "formats": "Tour Types",
+    "calendar": "Calendar",
+    "blog": "Blog",
+    "about": "About",
+    "contacts": "Contacts"
+  },
+  "destinations": {
+    "sakhalin": "Sakhalin",
+    "sakhalinSouth": "South Sakhalin",
+    "sakhalinNorth": "North Sakhalin",
+    "moneron": "Moneron Island",
+    "kurils": "Kuril Islands",
+    "iturup": "Iturup",
+    "kunashir": "Kunashir",
+    "shikotan": "Shikotan",
+    "northernKurils": "Northern Kurils",
+    "paramushir": "Paramushir",
+    "onekotan": "Onekotan",
+    "comboTours": "Combo Tours",
+    "sakhalinKurils": "Sakhalin + Kurils"
+  },
+  "formats": {
+    "family": "Family Tours",
+    "active": "Active Tours",
+    "comfort": "Comfort Tours",
+    "vip": "VIP Tours",
+    "mice": "MICE / Corporate",
+    "fishing": "Fishing",
+    "skiing": "Skiing",
+    "expeditions": "Expeditions",
+    "jeep": "Jeep Tours",
+    "climbing": "Climbing"
+  },
+  "about": {
+    "company": "About Us",
+    "team": "Our Team",
+    "licenses": "Licenses",
+    "reviews": "Reviews",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Discover Sakhalin & Kurils",
+    "titleAccent": "from within",
+    "subtitle": "Born and living here. We guide you to volcanoes, ocean, and the Edge of the World — with care and excellence.",
+    "bullet1": "Routes crafted for you",
+    "bullet2": "Attention to every detail",
+    "bullet3": "Complete transparency",
+    "ctaPrimary": "Plan Your Journey",
+    "ctaSecondary": "Explore Routes",
+    "tourists": "tourists",
+    "experience": "of experience",
+    "onYandex": "on Yandex"
+  },
+  "trust": {
+    "years": "15+ years",
+    "yearsShort": "15 years",
+    "tourists": "12,000+",
+    "touristsLabel": "tourists",
+    "returnRate": "95% return",
+    "rating": "5.0",
+    "ratingLabel": "Yandex",
+    "rto": "RTO 022173",
+    "insurance": "Tour Insurance",
+    "planB": "Plan B Backup"
+  },
+  "whyUs": {
+    "label": "Our Philosophy",
+    "text1": "We live where others come to chase their dreams.",
+    "text2": "we've been showing Sakhalin to those who seek",
+    "text3": "authentic, rare, and truly their own experiences",
+    "since": "since 2009"
+  },
+  "impressions": {
+    "label": "Impressions",
+    "title": "Popular Experiences",
+    "subtitle": "Four ways to discover Sakhalin and the Kurils",
+    "volcanoes": "Volcanoes & Geysers",
+    "volcanoesDesc": "Feel the power of the earth",
+    "ocean": "Ocean & Whales",
+    "oceanDesc": "Meet the giants",
+    "mountains": "Mountains & Waterfalls",
+    "mountainsDesc": "Untouched wilderness",
+    "culture": "Culture & History",
+    "cultureDesc": "Immerse in local traditions"
+  },
+  "popularTours": {
+    "label": "Season Hits",
+    "title": "Season Hits",
+    "subtitle": "Best routes for the perfect balance of experiences and comfort",
+    "ctaButton": "Find a tour for my dates",
+    "tour1Title": "Sakhalin: Lighthouses & Hot Springs",
+    "tour1Desc": "Scenic routes with stays at the best hotels",
+    "tour2Title": "Kurils: Volcanoes & Islands",
+    "tour2Desc": "Expedition to the edge of the world with unique nature",
+    "tour3Title": "Family Sakhalin",
+    "tour3Desc": "Program for the whole family at a comfortable pace",
+    "tour4Title": "Kuril Expedition",
+    "tour4Desc": "Trekking to volcanoes and island wildlife",
+    "location": {
+      "sakhalin": "Sakhalin",
+      "kurils": "Kurils"
+    },
+    "groupSize": {
+      "upTo12": "up to 12 ppl",
+      "miniGroup": "mini-group",
+      "family": "family",
+      "upTo10": "up to 10 ppl"
+    }
+  },
+  "collections": {
+    "label": "Collections",
+    "title": "Travel Collections",
+    "subtitle": "Themed tour selections for different interests",
+    "family": "Family Tours",
+    "familyDesc": "Adventures for the whole family",
+    "cruise": "Cruises",
+    "cruiseDesc": "Sea expeditions to the Kurils",
+    "mice": "MICE",
+    "miceDesc": "Corporate events",
+    "fishing": "Fishing",
+    "fishingDesc": "Best fishing spots on the island",
+    "mayHolidays": "May Holiday Tours",
+    "mayHolidaysDesc": "Spring adventures for the holidays",
+    "march8": "March 8 Tours",
+    "march8Desc": "An unforgettable gift for loved ones"
+  },
+  "form": {
+    "name": "Your Name",
+    "namePlaceholder": "How should we address you?",
+    "phone": "Phone or Messenger",
+    "phonePlaceholder": "+7 (___) ___-__-__ or @telegram",
+    "comment": "Comment",
+    "commentOptional": "(optional)",
+    "commentPlaceholder": "Dates, number of people, preferences...",
+    "submit": "Submit",
+    "getProgram": "Get Route Options",
+    "noSpam": "No spam",
+    "responseTime": "We'll respond within 30 minutes during business hours",
+    "orWriteUs": "or message us",
+    "whatsapp": "WhatsApp",
+    "call": "Call Us",
+    "privacyText": "By clicking the button, you agree to our",
+    "privacyLink": "privacy policy"
+  },
+  "guideForm": {
+    "badge": "Personal Approach",
+    "title": "Get",
+    "titleAccent": "3 route",
+    "titleEnd": "options",
+    "subtitle": "Tell us about your preferences, and we'll prepare personalized offers based on your interests and budget",
+    "benefit1": "Programs for your dates",
+    "benefit2": "We'll consider your group",
+    "benefit3": "Exclusive locations",
+    "yearsExperience": "years of experience",
+    "yandexRating": "Yandex rating",
+    "formTitle": "Leave a Request",
+    "thankYouTitle": "Thank you for your request!",
+    "thankYouText": "We'll contact you within 30 minutes",
+    "thankYouSubtext": "We'll send personalized route options within 24 hours"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "tours": "Tours",
+    "aboutUs": "About Us",
+    "contacts": "Contacts",
+    "workingHours": "Working Hours",
+    "weekdays": "Mon-Fri: 10:00-19:00",
+    "weekends": "Sat-Sun: by appointment",
+    "city": "Yuzhno-Sakhalinsk",
+    "tourOperator": "Tour Operator RTO 022173",
+    "privacyPolicy": "Privacy Policy",
+    "allRights": "All rights reserved"
+  },
+  "sections": {
+    "popularTours": "Popular Tours",
+    "travelStyles": "Travel Styles",
+    "whyUs": "Why Us",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "team": "Our Team",
+    "gallery": "Gallery",
+    "howWeWork": "How We Work"
+  },
+  "quiz": {
+    "title": "Find Your",
+    "titleAccent": "Perfect Tour",
+    "subtitle": "Answer a few questions and get personalized recommendations",
+    "openButton": "Find Your Tour",
+    "step": "Step",
+    "of": "of",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "submit": "Submit",
+    "months": {
+      "01": "Jan",
+      "02": "Feb",
+      "03": "Mar",
+      "04": "Apr",
+      "05": "May",
+      "06": "Jun",
+      "07": "Jul",
+      "08": "Aug",
+      "09": "Sep",
+      "10": "Oct",
+      "11": "Nov",
+      "12": "Dec"
+    },
+    "format": {
+      "title": "How would you like to travel?",
+      "active": "Active",
+      "activeDesc": "Trekking, expeditions, adventures",
+      "relaxed": "Relaxed",
+      "relaxedDesc": "Contemplation, comfort, leisurely pace",
+      "balanced": "Balanced",
+      "balancedDesc": "A bit of everything",
+      "surprise": "Surprise Me",
+      "surpriseDesc": "I trust your choice"
+    },
+    "dates": {
+      "title": "When do you want to travel?",
+      "flexible": "Dates are flexible"
+    },
+    "duration": {
+      "title": "How long?",
+      "short": "5-7 days",
+      "medium": "8-10 days",
+      "long": "11-14 days",
+      "extended": "14+ days"
+    },
+    "group": {
+      "title": "Who's traveling?",
+      "adults": "Adults",
+      "children": "Children",
+      "childAge": "Child's age",
+      "flexible": "Group size is flexible"
+    },
+    "budget": {
+      "title": "Your budget per person",
+      "from": "from",
+      "currency": "₽"
+    },
+    "contact": {
+      "title": "How can we reach you?",
+      "name": "Your name",
+      "phone": "Phone or messenger",
+      "phonePlaceholder": "WhatsApp or Telegram",
+      "messenger": "Preferred messenger",
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram",
+      "call": "Call"
+    },
+    "success": {
+      "title": "Thank you!",
+      "text": "We'll contact you within 30 minutes",
+      "subtext": "We'll prepare personalized options for you"
+    }
+  },
+  "comfortFaq": {
+    "label": "Attention to Detail",
+    "title": "Everything is Planned Ahead",
+    "subtitle": "Answers to key questions about comfort and guarantees",
+    "cta": "Ask a Question",
+    "ctaText": "Have questions? We'll respond in messenger within 30 minutes",
+    "items": [
+      {
+        "question": "What if the weather changes?",
+        "answer": "We monitor forecasts in advance and adjust the route based on weather windows. Key experiences are preserved — only the order changes or equivalent alternatives are added: hot springs, scenic spots, food venues.",
+        "highlight": "Plan B is always ready"
+      },
+      {
+        "question": "What's the pace of the trip?",
+        "answer": "We adjust to you: 1-2 key stops per day, breaks for views and rest. You can 'lighten' a day on the go — short routes and alternatives without long walks are always available.",
+        "highlight": "No rushing or overload"
+      },
+      {
+        "question": "What's included in the price?",
+        "answer": "We provide a complete list of 'included / not included' before payment. Main expenses are fixed in the estimate, any options are agreed in advance. No surprise charges on site.",
+        "highlight": "Full transparency"
+      },
+      {
+        "question": "How is accommodation arranged?",
+        "answer": "Cozy places with a clear comfort level: bathroom and heating as standard, locations without everyday surprises. We select based on season and your pace, offering options in advance.",
+        "highlight": "Verified hotels"
+      },
+      {
+        "question": "Can I reschedule the trip?",
+        "answer": "Rescheduling terms are clear in advance and stated in the contract. We help find alternative dates or scenarios, guiding you step by step.",
+        "highlight": "Flexible terms"
+      },
+      {
+        "question": "How does support work?",
+        "answer": "A coordinator is in touch during the trip, solving any issues promptly. Before the tour — a personal manager for preparation. After — we stay in touch for feedback and future trips.",
+        "highlight": "Coordinator 24/7"
+      }
+    ]
+  },
+  "reviews": {
+    "label": "Guest Reviews",
+    "title": "Trusted by",
+    "titleAccent": "12,000+",
+    "titleEnd": "tourists",
+    "cta": "Leave a tour request",
+    "reviewLabel": "Review",
+    "items": [
+      {
+        "name": "Michael K.",
+        "age": "47, Moscow",
+        "tour": "Sakhalin + Kunashir",
+        "text": "We traveled with my wife for the first time so far. We were afraid of issues, but everything went perfectly. Coordinator available 24/7, great hotels, packed program, but no rushing.",
+        "highlight": "Coordinator available 24/7"
+      },
+      {
+        "name": "Olga V.",
+        "age": "42, St. Petersburg",
+        "tour": "Comfort Tour",
+        "text": "For the first time in a long while, I truly relaxed. No need to plan anything — just arrive and enjoy. Incredible views, amazing food!",
+        "highlight": "Incredible views"
+      },
+      {
+        "name": "Dmitry N.",
+        "age": "38, Kazan",
+        "tour": "Kuril Expedition",
+        "text": "When our flight was canceled due to weather, I thought everything was ruined. But the team instantly rearranged the program, and we saw even more. Professionals!",
+        "highlight": "Plan B worked perfectly"
+      },
+      {
+        "name": "Anna S.",
+        "age": "35, Vladivostok",
+        "tour": "Family Tour",
+        "text": "We took a tour with kids aged 8 and 12. The program was designed so everyone had fun. The kids still remember the whales and volcanoes!",
+        "highlight": "Perfect for families"
+      },
+      {
+        "name": "Sergey P.",
+        "age": "52, Novosibirsk",
+        "tour": "VIP Expedition",
+        "text": "In 30 years of traveling, I've never encountered this level of service. Helicopter transfers, fishing on untouched rivers, comfortable accommodation even in remote areas.",
+        "highlight": "Highest level of service"
+      },
+      {
+        "name": "Elena M.",
+        "age": "44, Yekaterinburg",
+        "tour": "Gastro Tour",
+        "text": "I went alone and was a bit nervous. But the group was great, guide Anna is wonderful! Crabs, caviar, scallops — a gastronomic paradise.",
+        "highlight": "Gastronomic paradise"
+      }
+    ]
+  },
+  "guarantees": {
+    "label": "Reliability",
+    "title": "Guarantees for",
+    "titleAccent": "Your Peace of Mind",
+    "subtitle": "Book without risks — all financial guarantees are secured by contract",
+    "mainBadge": "Main Guarantee",
+    "questionTitle": "Have questions about guarantees?",
+    "questionText": "Call us — we'll explain all booking, payment, and refund conditions in detail",
+    "items": [
+      {
+        "title": "100% Refund on Cancellation",
+        "description": "Full refund when canceling 14+ days before the tour. 7-14 days — 80%."
+      },
+      {
+        "title": "All Tours Are Insured",
+        "description": "Tour operator financial guarantee. Your money is protected by law."
+      },
+      {
+        "title": "Price Lock",
+        "description": "Book today — price is fixed. No extra charges if exchange rates change."
+      },
+      {
+        "title": "Contract and Receipt",
+        "description": "Official contract with tour operator. Complete document package for accounting."
+      }
+    ]
+  },
+  "howWeWork": {
+    "label": "Process",
+    "title": "How We",
+    "titleAccent": "Plan",
+    "titleEnd": "Your Journey",
+    "subtitle": "Clear process — less uncertainty.",
+    "cta": "Get 3 Scenarios",
+    "steps": [
+      {
+        "title": "Short Brief",
+        "description": "Understanding dates, pace, interests, comfort.",
+        "number": "01"
+      },
+      {
+        "title": "Expert Call",
+        "description": "Clarifying details and risks (weather/logistics).",
+        "number": "02"
+      },
+      {
+        "title": "Route + Estimate",
+        "description": "2-3 scenarios to choose from, no hidden fees.",
+        "number": "03"
+      },
+      {
+        "title": "Travel with Support",
+        "description": "Coordinator in touch + Plan B.",
+        "number": "04"
+      }
+    ]
+  },
+  "aboutTeam": {
+    "label": "About Us",
+    "title": "Our Team",
+    "subtitle": "People who live and work on Sakhalin create your journeys",
+    "companyTitle": "SakhTravel — Your Guide at the Edge of the World",
+    "companyText1": "Since 2010, we've been helping travelers discover the unique nature of Sakhalin and the Kuril Islands. Our mission is to show the beauty of the Far Eastern islands through the lens of comfort, safety, and attention to detail.",
+    "companyText2": "Every tour is created with your interests and wishes in mind. We work only with verified partners and guarantee the quality of all services.",
+    "rto": "RTO 022173",
+    "licensedOperator": "Licensed Tour Operator",
+    "expertsTitle": "Travel with",
+    "expertsTitleAccent": "Experts",
+    "stats": {
+      "years": "years in business",
+      "tourists": "happy tourists",
+      "routes": "unique routes",
+      "rating": "Yandex rating"
+    },
+    "experts": [
+      {
+        "name": "Ivan Petrov",
+        "role": "South Sakhalin Guide",
+        "experience": "10 years in the region",
+        "quote": "\"My main goal is for you to leave feeling that Sakhalin has become your second home.\""
+      },
+      {
+        "name": "Anna Smirnova",
+        "role": "Gastronomy Expert",
+        "experience": "Local Cuisine",
+        "quote": "\"I personally test the restaurants and products we recommend to guests.\""
+      },
+      {
+        "name": "Sergey Nikolaev",
+        "role": "Fishing Specialist",
+        "experience": "Sea and River",
+        "quote": "\"I select fishing spots and formats based on your experience level.\""
+      },
+      {
+        "name": "Ekaterina Li",
+        "role": "Trip Coordinator",
+        "experience": "Your Personal Manager",
+        "quote": "\"I make sure all details are taken care of before your departure.\""
+      }
+    ]
+  },
+  "partners": {
+    "label": "Partners",
+    "title": "They Trust Us",
+    "subtitle": "Corporate clients who choose us for organizing events and trips",
+    "note": "Over 50 corporate clients in 15 years"
+  },
+  "faq": {
+    "label": "Questions",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to questions our guests ask most often",
+    "cta": "Ask a Manager",
+    "notFound": "Didn't find your answer?",
+    "items": [
+      {
+        "question": "How do I pay for a tour?",
+        "answer": "We accept bank cards (Visa, MasterCard, Mir), bank transfers, and offer installment plans from our partner banks for up to 12 months. Deposit is 30% of the tour cost, balance due 14 days before departure."
+      },
+      {
+        "question": "What's included in the tour price?",
+        "answer": "Included: accommodation at selected category hotels, transfers per itinerary, meals (breakfasts and lunches on excursions), guide services, entrance tickets, and insurance. Airfare is separate, but we'll help find optimal tickets."
+      },
+      {
+        "question": "Can I change the travel dates?",
+        "answer": "Yes, you can reschedule without extra cost 30 days before the tour. Later changes may incur hotel rebooking fees. We always accommodate and help find the best solution."
+      },
+      {
+        "question": "How does insurance work?",
+        "answer": "All our tours include basic accident insurance. You can also get an extended policy covering trip cancellation and medical expenses. We partner with leading Russian insurance companies."
+      },
+      {
+        "question": "What if my flight is canceled?",
+        "answer": "We always have a 'Plan B'. For flight delays or cancellations, we quickly adjust the program: reschedule excursions, book airport hotels, and handle all airline issues. Your coordinator is available 24/7."
+      },
+      {
+        "question": "What fitness level is required?",
+        "answer": "We have programs for any fitness level. Comfort tours suit everyone — minimal walking, comfortable transport. Active tours include 3-6 hour treks requiring basic fitness. We'll find the optimal route for your abilities."
+      },
+      {
+        "question": "Can I travel with children?",
+        "answer": "Absolutely! We have special family programs with adapted pace, fun activities for kids, and convenient logistics. Recommended for children 5+. We accommodate dietary needs and family schedules."
+      },
+      {
+        "question": "How can I contact you?",
+        "answer": "Call us at +7 (4242) 33-78-78, message us on WhatsApp or Telegram, or submit a request through our website. We respond within 30 minutes during business hours (10:00-20:00 Sakhalin time)."
+      }
+    ]
+  },
+  "stickyCta": {
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "request": "Request",
+    "modalTitle": "Get 3 Options",
+    "modalSubtitle": "We'll find a route for your dates",
+    "namePlaceholder": "Your name",
+    "phonePlaceholder": "WhatsApp or Telegram",
+    "submitButton": "Get Program",
+    "successTitle": "Request sent!",
+    "successText": "We'll call back in 5 minutes",
+    "noSpam": "No spam",
+    "responseTime": "Response in 30 min",
+    "privacyText": "By clicking the button, you agree to the",
+    "privacyLink": "privacy policy"
+  }
+}

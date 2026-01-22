@@ -1,0 +1,1863 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ========== PREMIUM PALETTE v1.0 ========== */
+  
+  /* ---------- Primary - Глубокий океанский синий (Охотское море) ---------- */
+  --c-primary: #30495E;
+  --c-primary-light: #456175;    /* hover */
+  --c-primary-dark: #212F3C;     /* pressed */
+  --c-primary-hover: #456175;    /* alias */
+  
+  /* ---------- Secondary - Приглушённое шампань (премиум-золото) ---------- */
+  --c-secondary: #B89968;
+  --c-secondary-light: #CBAF82;  /* hover */
+  --c-secondary-dark: #8F7A52;   /* pressed */
+  
+  /* ---------- Accent - Тёмно-зелёный (тайга Сахалина) ---------- */
+  --c-accent: #3D6B5C;
+  --c-accent-light: #508570;     /* hover */
+  
+  /* ---------- Backgrounds ---------- */
+  --c-bg: #FFFFFF;               /* основной белый */
+  --c-surface: #FDFBF9;          /* тёплый белый для карточек */
+  --c-bg-alt: #FDFBF9;           /* альтернативный фон секций */
+  --c-bg-dark: #1A1F24;          /* footer */
+  
+  /* ---------- Text ---------- */
+  --c-text: #21272A;             /* основной текст */
+  --c-text-2: #687280;           /* вторичный текст */
+  --c-text-muted: #9CA3AF;       /* placeholder/disabled */
+  --c-navy: #1A1F24;             /* тёмный заголовок */
+  
+  /* ---------- Borders ---------- */
+  --c-border: #E5E7EB;           /* светлая граница */
+  --c-border-strong: #CBD5E1;    /* акцентная граница */
+
+  /* ---------- Status colors ---------- */
+  --c-success: #3D6B5C;          /* = accent */
+  --c-warning: #B89968;          /* = secondary */
+  --c-gold: #B89968;             /* alias */
+  --c-gold-dark: #8F7A52;
+  --c-danger: #8B4A4A;           /* приглушённый красный */
+
+  /* ---------- Foundations (layout) - PREMIUM ---------- */
+  --radius-sm: 2px;              /* минимальные закругления */
+  --radius-md: 4px;              /* карточки и кнопки */
+  --radius-lg: 4px;              /* карточки */
+  --radius-xl: 8px;              /* только модальные окна */
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);   /* из дизайн-системы v2.0 */
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.10);   /* из дизайн-системы v2.0 */
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.08); /* двойная тень */
+
+  --space-1: 6px;
+  --space-2: 10px;
+  --space-3: 14px;
+  --space-4: 18px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* ---------- Premium Spacing (из дизайн-системы v2.0) ---------- */
+  --section-padding-desktop: 120px;
+  --section-padding-tablet: 100px;
+  --section-padding-mobile: 64px;   /* было 80px, исправлено по ДС */
+  --section-gap: 32px;
+
+  /* ---------- Semantic tokens ---------- */
+  --link: var(--c-primary);
+  --link-hover: var(--c-primary-light);
+
+  --focus-ring: rgba(48, 73, 94, 0.25); /* primary at 25% */
+
+  --btn-primary-bg: var(--c-primary);
+  --btn-primary-bg-hover: var(--c-primary-light);
+  --btn-primary-text: #FFFFFF;
+
+  --btn-secondary-bg: transparent;
+  --btn-secondary-text: var(--c-text);
+  --btn-secondary-border: var(--c-border);
+  --btn-secondary-border-hover: var(--c-border-strong);
+
+  /* Premium button - белая на тёмном фоне */
+  --btn-premium-bg: #FFFFFF;
+  --btn-premium-text: var(--c-primary);
+  --btn-premium-bg-hover: var(--c-surface);
+
+  --chip-bg: #FFFFFF;
+  --chip-border: var(--c-border);
+  --chip-text: var(--c-text);
+
+  /* ---------- Segment accents ---------- */
+  --seg-comfort: var(--c-primary);
+  --seg-vip: var(--c-navy);
+  --seg-active: var(--c-primary);
+  --seg-family: var(--c-secondary);
+  --seg-fishing: var(--c-navy);
+  --seg-mice: var(--c-primary-dark);
+  
+  /* Legacy compatibility */
+  --primary: var(--c-primary);
+  --secondary: var(--c-secondary);
+  --accent: var(--c-accent);
+  --primary-dark: var(--c-primary-hover);
+  --accent: var(--c-warning);
+  --bg-light: var(--c-bg);
+  --text-main: var(--c-text);
+}
+
+/* VIP тема — Palette B "Editorial Premium" */
+html[data-theme="vip"] {
+  --c-bg: #FBF7F0;
+  --c-surface: #FFFFFF;
+  --c-border: #E9E2D8;
+
+  --c-text: #15181C;
+  --c-text-2: #525A62;
+  --c-text-muted: #7B858F;
+
+  --c-primary: #8A6A3D;         /* bronze */
+  --c-primary-hover: #765A33;
+
+  --c-navy: #101B2A;
+
+  --btn-primary-bg: var(--c-primary);
+  --btn-primary-bg-hover: var(--c-primary-hover);
+  --btn-primary-text: #FFFFFF;
+
+  --seg-vip: var(--c-primary);
+}
+
+/* Active тема — Palette C "Nature & Adventure, but Premium" */
+html[data-theme="active"] {
+  --c-bg: #F2F5F3;
+  --c-surface: #FFFFFF;
+  --c-border: #DDE5E0;
+
+  --c-text: #19211E;
+  --c-text-2: #4C5A54;
+  --c-text-muted: #7B8A84;
+
+  --c-primary: #1F5B3F;         /* deep forest */
+  --c-primary-hover: #174633;
+
+  --btn-primary-bg: var(--c-primary);
+  --btn-primary-bg-hover: var(--c-primary-hover);
+  --btn-primary-text: #FFFFFF;
+
+  --seg-active: var(--c-primary);
+}
+
+[data-hydration-error] { display: none !important; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========== UI Components (Design System) ========== */
+@layer components {
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;       /* из дизайн-системы v2.0 */
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1;
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);  /* из дизайн-системы v2.0 */
+    box-shadow: var(--shadow-sm);
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .btn-primary {
+    background: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+    box-shadow: var(--shadow-sm);
+    padding: 14px 28px;
+    font-size: 15px;
+  }
+  .btn-primary:hover { 
+    background: var(--btn-primary-bg-hover); 
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .btn-primary:active { transform: translateY(0px); }
+
+  /* CTA кнопка (coral) - из дизайн-системы v2.0 */
+  .btn-cta {
+    background: var(--c-cta);
+    color: white;
+    box-shadow: var(--shadow-sm);
+    padding: 14px 28px;
+    font-size: 15px;
+  }
+  .btn-cta:hover {
+    background: var(--c-cta-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .btn-cta:active { transform: translateY(0px); }
+
+  .btn-secondary {
+    background: var(--btn-secondary-bg);
+    color: var(--btn-secondary-text);
+    border-color: var(--btn-secondary-border);
+  }
+  .btn-secondary:hover { border-color: var(--btn-secondary-border-hover); }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--c-text);
+    border-color: transparent;
+  }
+  .btn-ghost:hover { background: rgba(15, 30, 43, 0.05); }
+
+  .btn[aria-disabled="true"],
+  .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  /* ---------- Tabs ---------- */
+  .tabs {
+    display: inline-flex;
+    gap: 8px;
+    padding: 6px;
+    border: 1px solid var(--c-border);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+  }
+
+  .tab {
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--c-text);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 160ms ease;
+  }
+
+  .tab[aria-selected="true"] {
+    background: #FFFFFF;
+    border-color: var(--c-border);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .tab:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  /* ---------- Badge / Segment Marker ---------- */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--c-border);
+    background: #FFFFFF;
+    color: var(--c-text);
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .badge::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--seg-comfort);
+  }
+
+  .badge.vip::before { background: var(--seg-vip); }
+  .badge.active::before { background: var(--seg-active); }
+  .badge.family::before { background: var(--seg-family); }
+  .badge.fishing::before { background: var(--seg-fishing); }
+  .badge.mice::before { background: var(--seg-mice); }
+
+  /* ---------- Tour Card (TZ Critical Fix #2: Premium Hover) ---------- */
+  .tour-card {
+    border: 1px solid var(--c-border);
+    background: var(--c-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, box-shadow;
+    cursor: pointer;
+    position: relative;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .tour-card:hover {
+    box-shadow: 
+      0 20px 50px rgba(15, 30, 43, 0.15), 
+      0 8px 20px rgba(15, 30, 43, 0.1),
+      0 0 0 1px rgba(14, 90, 90, 0.1);
+    transform: translateY(-8px);
+    border-color: rgba(14, 90, 90, 0.25);
+  }
+
+  .tour-card:active {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(15, 30, 43, 0.12);
+    transition-duration: 0.15s;
+  }
+
+  /* Zoom изображения при hover */
+  .tour-card img {
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .tour-card:hover img {
+    transform: scale(1.05);
+  }
+
+  /* Overlay при hover для изображений */
+  .tour-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.3s ease;
+    pointer-events: none;
+    border-radius: inherit;
+    z-index: 1;
+  }
+  .tour-card:hover::after {
+    background: rgba(0, 0, 0, 0.03);
+  }
+  .tour-card > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Кнопки внутри карточки */
+  .tour-card .btn,
+  .tour-card button {
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 3;
+  }
+  .tour-card:hover .btn,
+  .tour-card:hover button[type="submit"] {
+    transform: translateY(-2px);
+  }
+
+  /* Focus для клавиатурной навигации (Accessibility) */
+  .tour-card:focus-visible {
+    outline: 2px solid var(--c-primary);
+    outline-offset: 2px;
+  }
+
+  .tour-card__media {
+    aspect-ratio: 16 / 9;
+    background: #ddd;
+  }
+
+  .tour-card__body {
+    padding: var(--space-5);
+    display: grid;
+    gap: 12px;
+  }
+
+  .tour-card__title {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: -0.2px;
+    color: var(--c-text);
+  }
+
+  .tour-card__meta {
+    color: var(--c-text-2);
+    font-size: 13px;
+  }
+
+  .tour-card__highlights {
+    margin: 0;
+    padding-left: 16px;
+    color: var(--c-text);
+    font-size: 14px;
+  }
+
+  .tour-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 6px;
+  }
+
+  .tour-card__price {
+    color: var(--c-text);
+    font-weight: 700;
+  }
+  .tour-card__price small {
+    display: block;
+    color: var(--c-text-2);
+    font-weight: 600;
+  }
+
+  /* ---------- Filters / Chips ---------- */
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--chip-border);
+    background: var(--chip-bg);
+    color: var(--chip-text);
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 160ms ease;
+  }
+
+  .chip[aria-pressed="true"] {
+    border-color: rgba(14, 90, 90, 0.45);
+    box-shadow: 0 0 0 3px rgba(14, 90, 90, 0.14);
+  }
+
+  .chip:hover {
+    border-color: rgba(14, 90, 90, 0.25);
+  }
+
+  .select {
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--c-border);
+    background: #FFFFFF;
+    color: var(--c-text);
+    font-weight: 600;
+  }
+  .select:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ============================================
+   QUICK WINS: PREMIUM IMPROVEMENTS (TZ v1.0)
+   ============================================ */
+
+/* ========================================
+   QUICK WIN #1: УВЕЛИЧИТЬ РАЗМЕРЫ КНОПОК И УЛУЧШИТЬ CTA
+   Эффект: +8-12% конверсии
+   ======================================== */
+
+/* Primary Button - Премиум стиль */
+.btn-premium {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-premium-primary {
+  background: var(--c-primary);
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 
+    0 1px 3px rgba(14, 90, 90, 0.12),
+    0 4px 12px rgba(14, 90, 90, 0.25),
+    0 8px 24px rgba(14, 90, 90, 0.15);
+}
+
+.btn-premium-primary:hover {
+  background: var(--c-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 2px 6px rgba(14, 90, 90, 0.15),
+    0 8px 20px rgba(14, 90, 90, 0.3),
+    0 16px 40px rgba(14, 90, 90, 0.2);
+}
+
+.btn-premium-primary:active {
+  transform: translateY(0);
+  box-shadow: 
+    0 1px 2px rgba(14, 90, 90, 0.1),
+    0 2px 8px rgba(14, 90, 90, 0.2);
+}
+
+.btn-premium-secondary {
+  background: transparent;
+  color: var(--c-text);
+  border: 2px solid var(--c-border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.btn-premium-secondary:hover {
+  border-color: var(--c-primary);
+  background: rgba(14, 90, 90, 0.04);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(14, 90, 90, 0.1);
+}
+
+/* Hero CTA - Особо крупные кнопки */
+.btn-hero {
+  padding: 20px 48px;
+  font-size: 18px;
+  min-width: 240px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 
+    0 4px 16px rgba(0, 0, 0, 0.2),
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Адаптивность кнопок */
+@media (max-width: 768px) {
+  .btn-premium {
+    padding: 16px 32px;
+    font-size: 16px;
+  }
+  
+  .btn-hero {
+    padding: 18px 36px;
+    font-size: 16px;
+    min-width: 200px;
+  }
+}
+
+/* ========================================
+   QUICK WIN #2: ДОБАВИТЬ ТЕНИ И ГЛУБИНУ
+   Эффект: +5-8% конверсии
+   ======================================== */
+
+/* Система elevation */
+.elevation-1 {
+  box-shadow: 
+    0 1px 3px rgba(15, 30, 43, 0.08),
+    0 2px 6px rgba(15, 30, 43, 0.04);
+}
+
+.elevation-2 {
+  box-shadow: 
+    0 2px 8px rgba(15, 30, 43, 0.08),
+    0 4px 16px rgba(15, 30, 43, 0.06);
+}
+
+.elevation-3 {
+  box-shadow: 
+    0 4px 12px rgba(15, 30, 43, 0.1),
+    0 8px 24px rgba(15, 30, 43, 0.08);
+}
+
+.elevation-4 {
+  box-shadow: 
+    0 8px 24px rgba(15, 30, 43, 0.12),
+    0 16px 48px rgba(15, 30, 43, 0.1);
+}
+
+/* Навигация с тенью */
+.nav-shadow {
+  box-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.04),
+    0 4px 16px rgba(0, 0, 0, 0.02);
+  transition: box-shadow 0.3s ease;
+}
+
+.nav-shadow-scrolled {
+  box-shadow: 
+    0 4px 16px rgba(0, 0, 0, 0.08),
+    0 8px 32px rgba(0, 0, 0, 0.04);
+}
+
+/* Карточки с глубиной */
+.card-elevated {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 
+    0 2px 8px rgba(15, 30, 43, 0.06),
+    0 4px 16px rgba(15, 30, 43, 0.04);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-elevated:hover {
+  box-shadow: 
+    0 12px 40px rgba(15, 30, 43, 0.12),
+    0 24px 64px rgba(15, 30, 43, 0.08);
+  transform: translateY(-8px) scale(1.01);
+}
+
+/* Формы с тенью */
+.form-elevated {
+  background: var(--c-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 
+    0 8px 32px rgba(15, 30, 43, 0.1),
+    0 16px 48px rgba(15, 30, 43, 0.08);
+  padding: 32px;
+}
+
+/* Input с внутренней тенью */
+.input-premium {
+  background: #FFFFFF;
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 16px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+}
+
+.input-premium:focus {
+  outline: none;
+  border-color: var(--c-primary);
+  box-shadow: 
+    inset 0 2px 4px rgba(0, 0, 0, 0.03),
+    0 0 0 4px rgba(14, 90, 90, 0.1);
+  transform: scale(1.01);
+}
+
+/* ========================================
+   QUICK WIN #3: УЛУЧШИТЬ КОНТРАСТ ТЕКСТА НА ИЗОБРАЖЕНИЯХ
+   Эффект: +3-5% конверсии
+   ======================================== */
+
+/* Градиентный оверлей для hero */
+.hero-overlay {
+  position: relative;
+}
+
+.hero-overlay::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(14, 90, 90, 0.75) 0%,
+    rgba(14, 90, 90, 0.5) 30%,
+    rgba(14, 90, 90, 0.45) 50%,
+    rgba(0, 0, 0, 0.35) 80%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-overlay::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at center bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-overlay > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Text-shadow для заголовков на изображениях */
+.text-shadow-hero {
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    0 4px 16px rgba(0, 0, 0, 0.2),
+    0 0 40px rgba(0, 0, 0, 0.15);
+}
+
+.text-shadow-subtitle {
+  text-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.5),
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Подложка под текстом (backdrop) */
+.hero-text-backdrop {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0.25) 50%,
+    rgba(0, 0, 0, 0.35) 100%
+  );
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  padding: 48px 64px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Карточки с фоном */
+.card-with-overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-with-overlay::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 60%;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0.4) 40%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.card-with-overlay > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ========================================
+   QUICK WIN #4: СОКРАТИТЬ HERO-СЕКЦИЮ
+   Эффект: +5-7% конверсии
+   ======================================== */
+
+/* Оптимизированная высота hero */
+.hero-optimized {
+  min-height: 75vh;
+  max-height: 85vh;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 0 100px;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .hero-optimized {
+    min-height: 70vh;
+    padding: 100px 0 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-optimized {
+    min-height: 60vh;
+    max-height: 70vh;
+    padding: 80px 0 60px;
+  }
+}
+
+/* Индикатор скролла */
+.scroll-indicator {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.scroll-indicator::after {
+  content: '↓';
+  display: block;
+  font-size: 32px;
+  color: white;
+  opacity: 0.9;
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-indicator.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scroll-indicator:hover::after {
+  color: rgb(212, 165, 116);
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-12px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-6px);
+  }
+}
+
+@media (max-width: 768px) {
+  .scroll-indicator {
+    bottom: 20px;
+  }
+  .scroll-indicator::after {
+    font-size: 28px;
+  }
+}
+
+/* ========================================
+   QUICK WIN #5: ДОБАВИТЬ HOVER-ЭФФЕКТЫ
+   Эффект: +8-10% конверсии
+   ======================================== */
+
+/* Глобальные transitions */
+a, button, input, textarea, select, .interactive {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Карточки туров - улучшенный hover */
+.tour-card-premium {
+  border: 1px solid var(--c-border);
+  background: var(--c-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  will-change: transform, box-shadow;
+}
+
+.tour-card-premium:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  border-color: rgba(14, 90, 90, 0.2);
+}
+
+.tour-card-premium img {
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tour-card-premium:hover img {
+  transform: scale(1.1);
+}
+
+/* Ссылки - анимированное подчеркивание */
+.link-animated {
+  position: relative;
+  text-decoration: none;
+}
+
+.link-animated::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.link-animated:hover::after {
+  width: 100%;
+}
+
+/* Иконки в кнопках */
+.btn svg,
+.btn i,
+.btn-premium svg,
+.btn-premium i {
+  transition: transform 0.3s ease;
+}
+
+.btn:hover svg,
+.btn:hover i,
+.btn-premium:hover svg,
+.btn-premium:hover i {
+  transform: translateX(4px);
+}
+
+/* Формы - focus эффекты */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--c-primary);
+  box-shadow: 0 0 0 4px rgba(14, 90, 90, 0.1);
+  transform: scale(1.01);
+}
+
+/* Навигация - подчеркивание */
+.nav-link-animated {
+  position: relative;
+}
+
+.nav-link-animated::before {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background: var(--c-primary);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.nav-link-animated:hover::before,
+.nav-link-animated.active::before {
+  width: 100%;
+}
+
+/* Бейджи hover */
+.badge-hover {
+  transition: all 0.3s ease;
+}
+
+.badge-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Ripple эффект */
+@keyframes ripple {
+  to {
+    transform: translate(-50%, -50%) scale(4);
+    opacity: 0;
+  }
+}
+
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-ripple::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.6s, opacity 0.6s;
+  pointer-events: none;
+}
+
+.btn-ripple:active::before {
+  animation: ripple 0.6s ease-out;
+}
+
+/* ========================================
+   QUICK WIN #6: УЛУЧШИТЬ ТИПОГРАФИЧЕСКУЮ ИЕРАРХИЮ
+   Эффект: +5-7% конверсии
+   ======================================== */
+
+/* Модульная шкала типографики (ratio 1.25) */
+.type-hero {
+  font-size: clamp(40px, 6vw, 76px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Premium Hero H1 - Playfair Display */
+.hero-h1-premium {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+@media (max-width: 768px) {
+  .hero-h1-premium {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+}
+
+/* Premium Typography - Playfair Display */
+.type-h1 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.type-h2 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.type-h3 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.type-h4 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.type-h5 {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.type-body-lg {
+  font-size: 20px;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+}
+
+.type-body {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.type-body-sm {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.type-caption {
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+/* Улучшенные отступы между секциями */
+.section-premium {
+  padding: var(--section-padding-desktop) 0;
+}
+.section-premium-hero {
+  padding: 150px 0;
+}
+
+@media (max-width: 1024px) {
+  .section-premium {
+    padding: var(--section-padding-tablet) 0;
+  }
+  .section-premium-hero {
+    padding: 120px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-premium {
+    padding: var(--section-padding-mobile) 0;
+  }
+  .section-premium-hero {
+    padding: 100px 0;
+  }
+}
+
+/* Улучшенная типографика H1/H2 (legacy) */
+.h1-premium {
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.h2-premium {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Scroll-анимации */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.6s ease forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.6s ease forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.5s ease forwards;
+}
+
+/* Stagger delays для списков */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* ========== TZ Critical Fix #2: Mobile Hover Disable ========== */
+@media (hover: none) and (pointer: coarse) {
+  /* На touch-устройствах отключаем hover-эффекты */
+  .tour-card:hover {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-color: var(--c-border);
+  }
+  .tour-card:hover img {
+    transform: none;
+  }
+  .tour-card:hover::after {
+    background: transparent;
+  }
+  /* Активное состояние вместо hover на мобильных */
+  .tour-card:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* ========== TZ Critical Fix #3: Scroll Animations ========== */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 
+    opacity 0.6s ease,
+    transform 0.6s ease;
+  will-change: opacity, transform;
+}
+
+.animate-on-scroll.animate-in,
+.animate-on-scroll[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Вариации анимаций */
+.animate-on-scroll.from-left {
+  transform: translateX(-30px);
+}
+.animate-on-scroll.from-left.animate-in {
+  transform: translateX(0);
+}
+
+.animate-on-scroll.from-right {
+  transform: translateX(30px);
+}
+.animate-on-scroll.from-right.animate-in {
+  transform: translateX(0);
+}
+
+.animate-on-scroll.scale {
+  transform: scale(0.9);
+}
+.animate-on-scroll.scale.animate-in {
+  transform: scale(1);
+}
+
+/* Уважение prefers-reduced-motion (Accessibility) */
+@media (prefers-reduced-motion: reduce) {
+  .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .tour-card,
+  .tour-card img {
+    transition: none;
+  }
+  .tour-card:hover {
+    transform: none;
+  }
+  .tour-card:hover img {
+    transform: none;
+  }
+}
+
+/* Мобильные — быстрые анимации */
+@media (max-width: 768px) {
+  .animate-on-scroll {
+    transition-duration: 0.4s;
+    transform: translateY(20px);
+  }
+}
+
+/* Увеличенный gap для карточек */
+.tour-grid-premium {
+  display: grid;
+  gap: 32px;
+}
+
+@media (min-width: 1024px) {
+  .tour-grid-premium {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* Премиум-секция с заголовком */
+.premium-section-title {
+  margin-bottom: 48px;
+}
+
+.premium-section-title h2 {
+  margin-bottom: 16px;
+}
+
+.premium-section-title p {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   ДОПОЛНИТЕЛЬНЫЕ ПРЕМИУМ УЛУЧШЕНИЯ
+   ======================================== */
+
+/* Pulse анимация для CTA */
+@keyframes pulse-cta {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 
+      0 4px 16px rgba(14, 90, 90, 0.25),
+      0 8px 32px rgba(14, 90, 90, 0.15);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 
+      0 6px 20px rgba(14, 90, 90, 0.3),
+      0 12px 40px rgba(14, 90, 90, 0.2);
+  }
+}
+
+.btn-pulse {
+  animation: pulse-cta 3s ease-in-out infinite;
+}
+
+.btn-pulse:hover {
+  animation: none;
+}
+
+/* Gradient text для акцентов */
+.gradient-text {
+  background: linear-gradient(135deg, var(--c-primary) 0%, #2E7D6B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glassmorphism card */
+.card-glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Premium divider */
+.divider-premium {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--c-border) 20%,
+    var(--c-border) 80%,
+    transparent 100%
+  );
+  margin: 60px 0;
+}
+
+/* ========== TZ #7: Premium Gold Accents ========== */
+.badge-gold {
+  background: linear-gradient(135deg, var(--c-gold) 0%, var(--c-gold-dark) 100%);
+  color: #1A1A1A;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 
+    0 2px 8px rgba(212, 165, 116, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.accent-gold {
+  color: var(--c-gold);
+}
+
+.border-gold {
+  border-color: var(--c-gold);
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, var(--c-gold) 0%, var(--c-gold-dark) 100%);
+}
+
+/* Premium card with gold border */
+.card-premium {
+  border: 2px solid var(--c-gold);
+  background: linear-gradient(135deg, #FFFCF7 0%, #FFF9E6 100%);
+  position: relative;
+}
+
+.card-premium::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, var(--c-gold) 0%, var(--c-gold-dark) 100%);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card-premium:hover::before {
+  opacity: 0.15;
+}
+
+/* Gold star rating */
+.stars-gold {
+  color: var(--c-gold);
+  fill: var(--c-gold);
+}
+
+/* ========== TZ #12: Premium Typography ========== */
+/* Apply serif font to headings */
+h1, h2, h3, h4, h5, h6,
+.heading,
+.font-heading {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+/* Hero headings - more elegant */
+.hero h1,
+.hero-title,
+.type-hero {
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+/* Section titles */
+.section-title,
+.type-h2,
+.type-h3 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 600;
+}
+
+/* Subtitles with italic for elegance */
+.subtitle-elegant {
+  font-family: var(--font-heading), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Blockquotes - premium style */
+blockquote {
+  font-family: var(--font-heading), Georgia, serif;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1.6;
+}
+
+/* Body text - modern sans-serif */
+body,
+p,
+.font-body {
+  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+}
+
+/* ============================================================
+   TZ #10: МОБИЛЬНАЯ ОПТИМИЗАЦИЯ — Comprehensive Mobile UX
+   ============================================================ */
+
+/* ---------- Safe Areas for Notched Devices ---------- */
+@supports (padding: max(0px)) {
+  .safe-area-bottom {
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  .safe-area-top {
+    padding-top: max(16px, env(safe-area-inset-top));
+  }
+}
+
+/* ---------- Touch Target Optimization (min 48px) ---------- */
+@media (max-width: 768px) {
+  /* Все интерактивные элементы — минимум 48px */
+  button,
+  a.btn,
+  input[type="submit"],
+  .interactive-element {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  /* Кнопки в формах */
+  form button[type="submit"],
+  form input[type="submit"] {
+    min-height: 52px;
+    font-size: 16px; /* Предотвращает зум на iOS */
+  }
+
+  /* Input fields — предотвращение зума */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="number"],
+  textarea,
+  select {
+    font-size: 16px !important; /* iOS zoom prevention */
+    min-height: 48px;
+    padding: 12px 16px;
+  }
+
+  /* Чекбоксы и радио-кнопки */
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+  }
+
+  /* Навигационные ссылки */
+  nav a,
+  .nav-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* ---------- Mobile Typography Scale ---------- */
+@media (max-width: 768px) {
+  /* Hero заголовки */
+  .type-h1,
+  h1 {
+    font-size: clamp(28px, 7vw, 36px);
+    line-height: 1.15;
+  }
+
+  /* Секционные заголовки */
+  .type-h2,
+  h2 {
+    font-size: clamp(24px, 6vw, 30px);
+    line-height: 1.2;
+  }
+
+  .type-h3,
+  h3 {
+    font-size: clamp(20px, 5vw, 24px);
+    line-height: 1.25;
+  }
+
+  /* Body text */
+  .type-body,
+  p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .type-body-lg {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  /* Small text */
+  .type-caption,
+  .text-xs {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
+
+/* ---------- Mobile Spacing Optimization ---------- */
+@media (max-width: 768px) {
+  /* Секции — уменьшенные отступы */
+  section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  /* Контейнер — безопасные отступы по краям */
+  .max-w-container,
+  .max-w-6xl,
+  .max-w-5xl,
+  .max-w-4xl,
+  .max-w-3xl {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Карточки — компактнее */
+  .card,
+  .tour-card,
+  .review-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  /* Grid gaps */
+  .grid {
+    gap: 16px;
+  }
+}
+
+/* ---------- Mobile CTA Buttons ---------- */
+@media (max-width: 768px) {
+  /* Основная CTA кнопка */
+  .btn-primary,
+  .btn.btn-primary,
+  a.btn-primary {
+    width: 100%;
+    min-height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 14px;
+    justify-content: center;
+  }
+
+  /* Вторичная кнопка */
+  .btn-secondary,
+  .btn.btn-secondary {
+    width: 100%;
+    min-height: 48px;
+    font-size: 15px;
+  }
+
+  /* Hero кнопки */
+  .btn-hero {
+    width: 100%;
+    max-width: 100%;
+    min-height: 52px;
+    padding: 14px 20px;
+  }
+}
+
+/* ---------- Mobile Forms ---------- */
+@media (max-width: 768px) {
+  /* Form layout */
+  form .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  /* Input styling */
+  .input-premium,
+  input.input-premium {
+    padding: 14px 16px;
+    font-size: 16px;
+    border-radius: 12px;
+  }
+
+  /* Labels */
+  label {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  /* Helper text */
+  .helper-text,
+  .form-hint {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+}
+
+/* ---------- Mobile Navigation ---------- */
+@media (max-width: 768px) {
+  /* Header height */
+  header {
+    min-height: 60px;
+  }
+
+  /* Mobile menu items */
+  .mobile-menu a,
+  .mobile-nav-link {
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 16px;
+    border-bottom: 1px solid var(--c-border);
+  }
+
+  /* Dropdown items */
+  .dropdown-item {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+}
+
+/* ---------- Mobile Cards & Lists ---------- */
+@media (max-width: 768px) {
+  /* Tour cards */
+  .tour-card {
+    border-radius: 16px;
+  }
+
+  .tour-card img {
+    border-radius: 12px 12px 0 0;
+  }
+
+  /* Feature lists */
+  .feature-list li,
+  .benefit-item {
+    padding: 10px 0;
+    font-size: 14px;
+  }
+
+  /* Badges */
+  .badge,
+  .tag {
+    padding: 6px 12px;
+    font-size: 11px;
+    border-radius: 8px;
+  }
+}
+
+/* ---------- Mobile Scroll Performance ---------- */
+@media (max-width: 768px) {
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Prevent horizontal scroll */
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Sticky elements optimization */
+  .sticky {
+    position: -webkit-sticky;
+    position: sticky;
+  }
+}
+
+/* ---------- Mobile Tap Feedback ---------- */
+@media (max-width: 768px) {
+  /* Active state for touch */
+  button:active,
+  a:active,
+  .clickable:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+
+  /* Remove tap highlight on iOS */
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Focus visible for accessibility */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--c-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* ---------- Mobile Images ---------- */
+@media (max-width: 768px) {
+  /* Responsive images */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Gallery images */
+  .gallery-image {
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+}
+
+/* ---------- Mobile Bottom Spacing (for Sticky CTA) ---------- */
+@media (max-width: 768px) {
+  /* Добавляем отступ снизу для sticky панели */
+  main,
+  .main-content {
+    padding-bottom: 80px;
+  }
+
+  /* Footer с учетом sticky панели */
+  footer {
+    padding-bottom: 100px;
+  }
+}
+
+/* ---------- Landscape Mobile Optimization ---------- */
+@media (max-width: 768px) and (orientation: landscape) {
+  /* Hero в ландшафтном режиме */
+  .hero-section,
+  section.hero {
+    min-height: 60vh;
+    max-height: 70vh;
+  }
+
+  /* Уменьшаем отступы */
+  section {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
+
+/* ---------- Small Mobile Devices (< 375px) ---------- */
+@media (max-width: 374px) {
+  /* Extra small screens */
+  .type-h1,
+  h1 {
+    font-size: 24px;
+  }
+
+  .type-h2,
+  h2 {
+    font-size: 20px;
+  }
+
+  /* Кнопки */
+  .btn-primary {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+
+  /* Отступы */
+  .max-w-container,
+  section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
